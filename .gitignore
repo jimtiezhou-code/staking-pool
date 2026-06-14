@@ -1,0 +1,10 @@
+# Compiler output
+out/
+cache/
+cache_lsp/
+
+# Environment
+.env
+
+# OS files
+.DS_Store
